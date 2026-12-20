@@ -2,7 +2,7 @@
 
 A timeline exhibition of abstract paintings from the [Harvard Art Museums](https://harvardartmuseums.org/) collection that work with orange, arranged from oldest to newest.
 
-**Live site:** https://jadapl.github.io/orange-exhibition/
+**Live site:**  https://orange-exhibition.vercel.app/
 
 ## Works
 
